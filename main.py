@@ -63,7 +63,7 @@ def set_cache(results: list):
 # ─────────────────────────────────────────────
 # プラン確認（シンプルなAPIキー認証）
 # ─────────────────────────────────────────────
-FREE_LIMIT = 5  # 無料プランは上位5銘柄まで
+FREE_LIMIT = 7  # 無料プランは上位5銘柄まで
 PREMIUM_API_KEY = os.getenv("PREMIUM_API_KEY", "premium-secret-key")
 
 def is_premium(x_api_key: Optional[str] = Header(None)) -> bool:
